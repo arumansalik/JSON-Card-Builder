@@ -14,7 +14,7 @@ import JsonPreview from "../Preview/JsonPreview";
 import ThemeSelector from "../ThemeSelector";
 
 import AddFieldButton from "./AddFieldButton";
-import SortableField from "../../dnd/SortableField";
+import SortableField from "../../DnD/SortableField";
 
 import {
     DndContext,
